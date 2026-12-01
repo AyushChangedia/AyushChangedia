@@ -1,0 +1,12 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   Git City — the isometric city, folders, octocat, light streaks and glow
+   from the reference card image, unchanged. assets/city-art.webp is that
+   card's inner area at full resolution: every art pixel keeps its exact RGB;
+   only the dark card background was made transparent and the text, icon,
+   badge and tags (which the page draws live) were removed. Anchored right
+   and bottom, scaled to the card's height (never stretched), as in the image.
+   ══════════════════════════════════════════════════════════════════════════ */
+.fx-city{isolation:isolate}
+.fx-city > :not(.city-art){position:relative;z-index:1}
+.city-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:url(city-art.webp) right bottom / auto 100% no-repeat}
