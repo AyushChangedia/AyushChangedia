@@ -11,3 +11,7 @@
 .fx-orb > :not(.orb-art){position:relative;z-index:1}
 .orb-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
   background:url(orb-art.webp) right bottom / auto 100% no-repeat}
+
+/* Card colour: the art above is recoloured blue (hue only, in OKLCH — shapes, shading and alpha
+   unchanged; red candles stay red) so the cards don't all read teal; the badge follows it. */
+.proj.fx-orb .metric{color:#6cb2ff;background:rgba(96,165,250,.09);border-color:rgba(96,165,250,.28)}

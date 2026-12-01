@@ -10,3 +10,7 @@
 .fx-flux > :not(.flux-art){position:relative;z-index:1}
 .flux-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
   background:url(flux-art.webp) right bottom / auto 100% no-repeat}
+
+/* Card colour: the art above is recoloured violet (hue only, in OKLCH — shapes, shading and alpha
+   unchanged) so the project cards don't all read teal; the badge follows it. */
+.proj.fx-flux .metric{color:#b79cff;background:rgba(167,139,250,.09);border-color:rgba(167,139,250,.28)}

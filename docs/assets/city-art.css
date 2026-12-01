@@ -10,3 +10,7 @@
 .fx-city > :not(.city-art){position:relative;z-index:1}
 .city-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
   background:url(city-art.webp) right bottom / auto 100% no-repeat}
+
+/* Card colour: the art above is recoloured neon pink (hue only, in OKLCH — shapes, shading and alpha
+   unchanged; the blue/purple buildings keep their colour) so the cards don't all read teal. */
+.proj.fx-city .metric{color:#f68ac6;background:rgba(244,114,182,.09);border-color:rgba(244,114,182,.28)}
