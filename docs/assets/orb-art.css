@@ -1,0 +1,13 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   ORB Strategy Backtester — the candles, trend curve, BANK NIFTY screen,
+   target and glow from the reference card screenshot, unchanged.
+   assets/orb-art.webp is that card's inner area at the screenshot's own
+   resolution: every art pixel keeps its exact RGB; only the dark card
+   background was made transparent and the text, icon, badge, tags and the
+   photo viewer's Edit/share buttons were removed. Anchored right and bottom,
+   scaled to the card's height (never stretched), as it sits in the image.
+   ══════════════════════════════════════════════════════════════════════════ */
+.fx-orb{isolation:isolate}
+.fx-orb > :not(.orb-art){position:relative;z-index:1}
+.orb-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:url(orb-art.webp) right bottom / auto 100% no-repeat}
