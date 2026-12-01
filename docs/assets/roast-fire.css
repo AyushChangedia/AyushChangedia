@@ -11,4 +11,4 @@
 .fx-roast{isolation:isolate}
 .fx-roast > :not(.roast-fire){position:relative;z-index:1}
 .roast-fire{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
-  background:url(roast-flames.webp) center bottom / 100% auto no-repeat}
+  background:url(roast-flames.webp?v=b570bfd6) center bottom / 100% auto no-repeat}

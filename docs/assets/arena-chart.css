@@ -8,4 +8,4 @@
 .fx-chart{isolation:isolate}
 .fx-chart > :not(.arena-chart){position:relative;z-index:1}
 .arena-chart{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
-  background:url(arena-chart.webp) right bottom / auto 100% no-repeat}
+  background:url(arena-chart.webp?v=be5e32aa) right bottom / auto 100% no-repeat}
