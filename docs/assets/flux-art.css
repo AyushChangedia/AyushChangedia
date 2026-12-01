@@ -1,0 +1,12 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   FluxFin — the bills, wallet, bar chart, sparkles and teal glow from the
+   reference card image, unchanged. assets/flux-art.webp is that card's inner
+   area at full resolution: every art pixel keeps its exact RGB; only the dark
+   card background was made transparent and the text, icon, badge and tags
+   (which the page draws live) were removed. Anchored right and bottom,
+   scaled to the card's height (never stretched), as it sits in the image.
+   ══════════════════════════════════════════════════════════════════════════ */
+.fx-flux{isolation:isolate}
+.fx-flux > :not(.flux-art){position:relative;z-index:1}
+.flux-art{position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:url(flux-art.webp) right bottom / auto 100% no-repeat}
